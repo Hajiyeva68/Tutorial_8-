@@ -1,0 +1,54 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# EF Core local database files
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Generated files
+Generated/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotCover
+*.dotCover
+
+# Test Results
+TestResults/
+
+# Packages
+packages/
